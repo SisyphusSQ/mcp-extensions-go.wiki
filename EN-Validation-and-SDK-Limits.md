@@ -1,6 +1,6 @@
 # Validation and SDK limits
 
-[中文](https://github.com/SisyphusSQ/mcp-extensions-go/wiki/Validation-and-SDK-Limits-ZH) · [Home](https://github.com/SisyphusSQ/mcp-extensions-go/wiki/Home)
+**English** · [中文](https://github.com/SisyphusSQ/mcp-extensions-go/wiki/ZH-Validation-and-SDK-Limits) · [Overview](https://github.com/SisyphusSQ/mcp-extensions-go/wiki/EN-Overview) · [Wiki home](https://github.com/SisyphusSQ/mcp-extensions-go/wiki/Home)
 
 This page separates implementation gaps from host acceptance and business ownership. The [capability matrix](https://github.com/SisyphusSQ/mcp-extensions-go/blob/main/docs/compatibility.md) remains the detailed implementation authority.
 

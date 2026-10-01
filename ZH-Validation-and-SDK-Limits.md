@@ -1,6 +1,6 @@
 # 验收状态与 SDK 限制
 
-[English](https://github.com/SisyphusSQ/mcp-extensions-go/wiki/Validation-and-SDK-Limits) · [中文首页](https://github.com/SisyphusSQ/mcp-extensions-go/wiki/Home-ZH)
+[English](https://github.com/SisyphusSQ/mcp-extensions-go/wiki/EN-Validation-and-SDK-Limits) · **中文** · [项目概览](https://github.com/SisyphusSQ/mcp-extensions-go/wiki/ZH-Overview) · [Wiki 首页](https://github.com/SisyphusSQ/mcp-extensions-go/wiki/Home)
 
 这里区分实现缺口、宿主验收和业务责任。[完整能力对应表](https://github.com/SisyphusSQ/mcp-extensions-go/blob/main/docs/compatibility.md)仍是详细实现状态的权威记录。
 

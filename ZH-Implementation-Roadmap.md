@@ -1,6 +1,6 @@
 # 可实现缺口与后续开发
 
-[English](https://github.com/SisyphusSQ/mcp-extensions-go/wiki/Implementation-Roadmap) · [中文首页](https://github.com/SisyphusSQ/mcp-extensions-go/wiki/Home-ZH)
+[English](https://github.com/SisyphusSQ/mcp-extensions-go/wiki/EN-Implementation-Roadmap) · **中文** · [项目概览](https://github.com/SisyphusSQ/mcp-extensions-go/wiki/ZH-Overview) · [Wiki 首页](https://github.com/SisyphusSQ/mcp-extensions-go/wiki/Home)
 
 除明确写为已有基础外，下列事项均为**尚未实现**，是后续开发清单，不是能力支持声明。上游参照为 `openai/mcp-extensions` 的 `900032d8bd7c1566202d0cb1666986584f932043`，2026-10-01 已独立核对它仍是上游 main。
 

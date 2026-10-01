@@ -1,6 +1,6 @@
 # Implementation roadmap
 
-[中文](https://github.com/SisyphusSQ/mcp-extensions-go/wiki/Implementation-Roadmap-ZH) · [Home](https://github.com/SisyphusSQ/mcp-extensions-go/wiki/Home)
+**English** · [中文](https://github.com/SisyphusSQ/mcp-extensions-go/wiki/ZH-Implementation-Roadmap) · [Overview](https://github.com/SisyphusSQ/mcp-extensions-go/wiki/EN-Overview) · [Wiki home](https://github.com/SisyphusSQ/mcp-extensions-go/wiki/Home)
 
 All items below are **not implemented**, unless explicitly described as an existing foundation. This is a future implementation checklist, not a support declaration. Upstream reference: `openai/mcp-extensions` commit `900032d8bd7c1566202d0cb1666986584f932043`, independently checked against upstream main on 2026-10-01.
 
